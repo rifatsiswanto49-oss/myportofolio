@@ -1,0 +1,59 @@
+     <!DOCTYPE html>
+     <html lang="id">
+     <head>
+         <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title>Portofolio Saya</title>
+         <link rel="stylesheet" href="style.css"> <!-- Link ke file CSS -->
+     </head>
+     <body>
+         <header>
+             <h1>Selamat Datang di Portofolio Saya</h1>
+             <p>Nama: Rifat Siswanto </p>
+             <img src="foto.jpg" alt="Foto Profil" width="200"> <!-- "D:\RIFAT\foto gtng.jpg" -->
+         </header>
+         
+         <section id="about">
+             <h2>Tentang Saya</h2>
+             <p>Saya adalah Saya adalah Rifat Siswanto, seorang siswa SMK Boash 1 
+jurusan Desain Komunikasi Visual (DKV) yang memiliki minat besar di bidang desain grafis, 
+komunikasi, dan visual. Saya telah mulai menguasai beberapa perangkat lunak desain seperti
+ Adobe Illustrator, Adobe Photoshop, Adobe Premiere Pro, dan Canva.. Saya memiliki pengalaman 
+di [keterampilan Anda].</p>
+         </section>
+         
+         <section id="projects">
+             <h2>Proyek Saya</h2>
+             <div class="project">
+                 <h3>Proyek 1</h3>
+                 <p>Deskripsi: saya mengerjakan banyak proyek.</p>
+                 <a href="ini proyeknya">Lihat Demo</a>
+             </div>
+             <div class="project">
+                 <h3>Proyek 2</h3>
+                 <p>Deskripsi: [Jelaskan proyek lain].</p>
+                 <a href="ini link">Lihat Demo</a>
+             </div>
+         </section>
+         
+         <section id="skills">
+             <h2>mengedit</h2>
+             <ul>
+                 <li>HTML & CSS</li>
+                 <li>JavaScript</li>
+                 <li>saya suka photography</li>
+             </ul>
+         </section>
+         
+         <section id="contact">
+             <h2>Hubungi Saya</h2>
+             <p>Email: rifatsiswanto202@gmail.com</p>
+             <p>LinkedIn: rifatsiswanto202</p>
+         </section>
+         
+         <footer>
+             <p>&copy; 2023 Rifat Siswanto. All rights reserved.</p>
+         </footer>
+     </body>
+     </html>
+     
